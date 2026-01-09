@@ -1,0 +1,48 @@
+.sticky-content {
+    padding: 10px;
+    font-size: 16px;
+    color: #000000;
+    overflow: hidden;
+    height: 220px;
+}
+
+.close-button {
+    color: #444;
+    font-weight: bold;
+    padding: 0px 0px;
+}
+
+.max-icon{
+    color: black;
+    width: 20px;
+    height: 20px;
+}
+
+.max-res-icon{
+    color: black;
+    width: 20px;
+    height: 20px;
+}
+
+.close-icon{
+    color: black;
+    width: 20px;
+    height: 20px;
+}
+.sticky-note {
+    background-color: #fbfd86;
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.sticky-header {
+    background-color: rgba(0,0,0,0.05);
+    border-radius: 9px 9px 0px 0px;
+    padding: 2px 5px;
+}
+
+.header-button {
+    padding: 4px;
+    margin: 0px 2px;
+}
